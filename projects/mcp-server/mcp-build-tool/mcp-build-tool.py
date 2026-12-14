@@ -2,7 +2,7 @@ def build_mcp_tool_descriptor(name: str, description: str, properties: dict, req
     """
     Returns a dictionary with name, description and inputSchema.
     """
-    descriptor = {
+    return {
         'name' : name,
         'description' : description,
         'inputSchema' : {
@@ -12,5 +12,3 @@ def build_mcp_tool_descriptor(name: str, description: str, properties: dict, req
             'additionalProperties' : False
                 }
     }
-
-    return descriptor
