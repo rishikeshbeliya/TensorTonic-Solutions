@@ -32,6 +32,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Validate Tool Arguments |  | https://www.tensortonic.com/projects/mcp-server/mcp-validate-arguments |
 | Build an MCP Request |  | https://www.tensortonic.com/projects/mcp-server/mcp-validate-request |
 | Reset Gate | Implement a GRU reset gate that controls how much of the previous hidden state contributes to the candidate state. | https://www.tensortonic.com/research/gru/gru-reset-gate |
+| Update Gate | Implement a GRU update gate that balances retained hidden memory against the new candidate representation. | https://www.tensortonic.com/research/gru/gru-update-gate |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/rishikeshbeliya)
 <!-- tensortonic:end -->
