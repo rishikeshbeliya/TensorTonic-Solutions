@@ -5,4 +5,4 @@ def dropout(x: torch.Tensor, p: float, training: bool,
     """
     Returns the inverted-dropout output with the shape and dtype of x.
     """
-    return  x if not training else (x * mask)/(1 - p)
+    return (x * mask)/(1 - p) if training else x
